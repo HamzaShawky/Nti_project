@@ -1,0 +1,95 @@
+*{
+    margin: 0 !important;
+    padding: 0 !important;
+
+}
+.nav-item{
+    position: relative;
+}
+.nav-item::after{
+    content: "";
+    width: 0;
+    height: 3px;
+    background-color: orange;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    transition: .5s;
+}
+.nav-item:hover::after{
+    width: 100%;
+}
+img{
+    width: 100%;
+    border-radius: 10px;
+    width: 210px;
+    height: 200px;
+    object-fit: cover;
+}
+body{
+    background-color: #1D0B0B !important;
+}
+.cont{
+    background-color:#4B3621 !important;
+
+}
+.cont a{
+    color: aliceblue !important;
+}
+#navbarNav li{
+    margin: 0 15px !important;
+}
+#product{
+    width: 15% !important;
+    background-color: #502009;
+    padding: 10px !important;
+    color: white;
+    border-radius: 10px;
+    margin: 20px 80px !important;
+    position: relative;
+}
+#product .btn{
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+    background-color: orange;
+    color: white;
+}
+#new{
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: orange !important;
+    border-radius: 10px !important;
+    padding: 5px !important;
+}
+footer{
+    background-color: #080303 !important;
+}
+.f{
+    display: flex;
+    justify-content: space-between !important;
+    background-color: #080303;
+    padding: 40px !important;
+}
+.f div{
+    margin: 20px 20px 30px 20px !important;
+    width: 30% !important;
+    color: white;
+    position: relative;
+}
+.f .p1{
+    width: 45% !important;
+}
+.p3{
+    margin: 0 20px !important;
+}
+.p3 input{
+    margin: 0 !important;
+    padding: 0 !important;
+    position: absolute;
+    left: -20px;
+    bottom: 0px;
+    height: 35px;
+    border-radius: 10px !important;
+}

@@ -1,0 +1,172 @@
+*{
+    margin: 0 !important;
+    padding: 0 !important;
+
+}
+img{
+    width: 100%;
+}
+ul{
+    list-style-type:none;
+}
+li{
+    margin-top: 7px !important;
+}
+.nav-item{
+    position: relative;
+}
+.nav-item::after{
+    content: "";
+    width: 0;
+    height: 3px;
+    background-color: orange;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    transition: .5s;
+}
+.nav-item:hover::after{
+    width: 100%;
+}
+.cont{
+    background-color:#4B3621 !important;
+
+}
+.cont a{
+    color: aliceblue !important;
+}
+#navbarNav li{
+    margin: 0 15px !important;
+}
+
+.hero{
+    background-image: url(uq-research-coffee-cup-2560x1440.jpg) !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: cover;
+    height: 660px;
+    position: relative;
+}
+.hero div{
+    width: 50%;
+    position: absolute;
+    top: 190px;
+    left: 50px;
+}
+.hero p{
+    font-size: 21px;
+}
+.hero .btns{
+    position: absolute;
+    top: 490px;
+    left: 50px;
+}
+.hero button{
+    border: none !important;
+    padding: 15px !important;
+    border-radius: 10px !important;
+    margin-right: 15px !important;
+}
+.hero button:nth-child(1){
+    background-color: #8B5E3C;
+    color: white;
+    transition: .5s;
+}
+.hero button:nth-child(1):hover{
+    transform: scale(1.06);
+}
+.hero button:nth-child(1):hover{
+    animation-name: moveY;
+    animation-duration: 1s;
+    animation-direction: alternate;
+    animation-iteration-count: infinite;
+}
+@keyframes moveY {
+    from{
+        transform: translateY(0px);
+    }
+    to{
+        transform: translateY(-10px);
+    }
+}
+button i{
+    transition: .5s;
+}
+.hero button:hover  button i{
+    transform: rotate(-20deg);
+}
+.hero button:nth-child(2){
+    background-color: transparent;
+    color: white;
+    border: 3px solid white !important;
+    transition: .5s;
+}
+.hero button:nth-child(2):hover{
+    background-color: #8B5E3C;
+    border: 3px solid #8B5E3C !important;
+}
+.hero h1{
+    font-size: 87px;
+    font-weight: 800;
+}
+.container_reviwe{
+    background-color: #1D0B0B !important;
+}
+.pep{
+    padding: 40px !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px !important;
+}
+.pep1{
+    width: 30%;
+    background-color:#502009;
+    color: white;
+    margin: 0 20px !important;
+    border-radius: 15px !important;
+}
+.pep1 img{
+    border-radius: 50% !important;
+    width: 50px;
+    height: 50px;
+}
+.pep1 p{
+    color: #CBBBA0 !important;
+    text-align: center !important;
+    margin-bottom: 25px !important;
+}
+.stars{
+    font-size: 21px !important;
+    margin-bottom: 10px !important;
+    color: #F4A339 !important;
+}
+footer{
+    background-color: #080303 !important;
+}
+.f{
+    display: flex;
+    justify-content: space-between !important;
+    padding: 40px !important;
+}
+.f div{
+    margin: 20px 20px 30px 20px !important;
+    width: 30% !important;
+    color: white;
+    position: relative;
+}
+.f .p1{
+    width: 45% !important;
+}
+.p3{
+    margin: 0 20px !important;
+}
+.p3 input{
+    margin: 0 !important;
+    padding: 0 !important;
+    position: absolute;
+    left: -20px;
+    bottom: 0px;
+    height: 35px;
+    border-radius: 10px !important;
+}
